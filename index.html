@@ -962,7 +962,7 @@
                 <button onclick="SettingsManager.sendIdeaWhatsApp()" class="py-3 px-4 rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white font-extrabold text-xs flex items-center justify-center gap-1.5">
                     <span>💡</span> Fikrimi WhatsApp'tan Gönder
                 </button>
-                <a href="https://wa.me/905309082276?text=Merhaba%2C%20Zihin%20At%C3%B6lyesi%20uygulamas%C4%B1n%C4%B1n%20geli%C5%9Fimi%20i%C3%A7in%20ba%C4%9F%C4%B1%C5%9F%20%2F%20destek%20sa%C4%9Flamak%20istiyorum." target="_blank" rel="noopener"
+                <a href="https://wa.me/905309082276?text=Merhaba%2C%20Zihin%20At%C3%B6lyesi%20uygulamas%C4%B1n%C4%B1n%20geli%C5%9Fimi%20i%C3%A7in%20destek%20%2F%20ba%C4%9F%C4%B1%C5%9F%20yapmak%20istiyorum." target="_blank" rel="noopener"
                    class="py-3 px-4 rounded-2xl bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-xs flex items-center justify-center gap-1.5">
                     <span>💚</span> Bağış Yap (0530 908 22 76)
                 </a>
@@ -1016,15 +1016,17 @@
 <script>
 /**
  * ============================================================================
- * FIREBASE YAPILANDIRMASI (İsterseniz kendi bilgilerinizi doğrudan buraya
- * yazabilir veya uygulama içindeki Ayarlar → Firebase bölümünden girebilirsiniz)
+ * FIREBASE YAPILANDIRMASI (Zihin Atölyesi Projesi)
  * ============================================================================
  */
 const DEFAULT_FIREBASE_CONFIG = {
-    apiKey: "",
-    authDomain: "",
-    databaseURL: "",
-    projectId: ""
+    apiKey: "AIzaSyAXfgVlt20-A9zINKYFcbUbI_R-bWRMF7M",
+    authDomain: "zihin-atolyesi.firebaseapp.com",
+    databaseURL: "https://zihin-atolyesi-default-rtdb.europe-west1.firebasedatabase.app",
+    projectId: "zihin-atolyesi",
+    storageBucket: "zihin-atolyesi.firebasestorage.app",
+    messagingSenderId: "440440229431",
+    appId: "1:440440229431:web:55c477c95fda2e46d439b2"
 };
 
 const FirebaseHub = {
